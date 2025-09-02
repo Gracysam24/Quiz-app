@@ -32,7 +32,7 @@ function App() {
       {showResult ? (
         <div style={styles.resultBox}>
           <h2>
-            Your Score: {score} / {questions.length}
+            My Score: {score} / {questions.length}
           </h2>
           <button onClick={restartQuiz} style={styles.button}>
            Restart Quiz
